@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-aSDW6PfJvCQfUet2VNVAR2dC0/jk0ioRqrpE3lKterI='; style-src 'sha256-3QfvH9Qz+ZxhAdTrCx/F9PVxF9kwcehh3s4itc8gql4='; img-src data:; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Scene not found — A&amp;A Cinematic Studios</title>
+  <meta name="description" content="This page could not be found. Return to A&amp;A Cinematic Studios.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0A0A0C">
+  <!-- GitHub Pages serves this file at any missing path, so relative asset URLs can break.
+       Styles and favicon are inlined; the home link is resolved by the script below. -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230A0A0C'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='23' fill='%23EDE6D8'%3EA%3Ctspan fill='%23C9A45C' font-style='italic'%3E%26amp;%3C/tspan%3EA%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --c-black: #000; --c-void: #0A0A0C; --c-night: #15151A; --c-line: #2A2A31;
+      --c-bone: #EDE6D8; --c-ash: #8F897D; --c-gold: #C9A45C; --c-ember: #B5482B;
+      --f-display: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --f-body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --f-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      --s-3: 16px; --s-4: 24px; --s-5: 40px; --s-6: 64px;
+      --gutter: clamp(16px, 5vw, 64px);
+      --bar: clamp(48px, 12vh, 120px);
+      --ease: cubic-bezier(.2, .7, .1, 1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100svh;
+      display: grid; place-items: center;
+      background: var(--c-night); color: var(--c-bone);
+      font: 1.0625rem/1.65 var(--f-body);
+      -webkit-font-smoothing: antialiased;
+    }
+    body::before, body::after {
+      content: ""; position: fixed; left: 0; right: 0; height: var(--bar); background: var(--c-black);
+    }
+    body::before { top: 0; }
+    body::after { bottom: 0; }
+    .marks {
+      position: fixed; inset: calc(var(--bar) + 16px) var(--gutter); pointer-events: none;
+      --g: linear-gradient(var(--c-gold), var(--c-gold));
+      background:
+        var(--g) top left / 18px 1px no-repeat, var(--g) top left / 1px 18px no-repeat,
+        var(--g) top right / 18px 1px no-repeat, var(--g) top right / 1px 18px no-repeat,
+        var(--g) bottom left / 18px 1px no-repeat, var(--g) bottom left / 1px 18px no-repeat,
+        var(--g) bottom right / 18px 1px no-repeat, var(--g) bottom right / 1px 18px no-repeat;
+    }
+    main { position: relative; z-index: 1; text-align: center; padding: calc(var(--bar) + var(--s-6)) var(--gutter); display: grid; gap: var(--s-4); justify-items: center; }
+    .slate { margin: 0; font: .75rem/1.4 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--c-ash); }
+    .slate b { color: var(--c-gold); font-weight: 500; }
+    .rec { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--c-ember); margin-right: 6px; vertical-align: 1px; }
+    h1 { margin: 0; font-family: var(--f-display); font-weight: 500; font-size: clamp(3rem, 9vw, 7rem); line-height: .95; letter-spacing: -.03em; }
+    h1 em { color: var(--c-gold); font-weight: 400; }
+    p { margin: 0; color: var(--c-ash); max-width: 40ch; }
+    .btn {
+      display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--s-4); margin-top: var(--s-3);
+      border: 1px solid var(--c-gold); color: var(--c-gold); text-decoration: none;
+      font-size: .75rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase;
+      transition: background-color 300ms var(--ease), color 300ms var(--ease);
+    }
+    .btn:hover, .btn:focus-visible { background: var(--c-gold); color: var(--c-void); }
+    :focus-visible { outline: 2px solid var(--c-gold); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <span class="marks" aria-hidden="true"></span>
+  <main>
+    <p class="slate"><span class="rec" aria-hidden="true"></span><b>SC 404</b> · Signal lost</p>
+    <h1>This scene <em>was cut.</em></h1>
+    <p>The page you were looking for is not in the final edit. The rest of the film is still running.</p>
+    <a class="btn" id="home" href="./">Back to the studio</a>
+  </main>
+  <script>
+    // On a GitHub Pages project site (user.github.io/repo/), send people to /repo/ rather than "./"
+    (function () {
+      var a = document.getElementById('home');
+      var seg = location.pathname.split('/').filter(Boolean)[0];
+      if (/\.github\.io$/.test(location.hostname) && seg && seg !== '404.html') a.href = '/' + seg + '/';
+    })();
+  </script>
+</body>
+</html>
